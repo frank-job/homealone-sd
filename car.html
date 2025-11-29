@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Shop</title>
+    
+    <!-- 1. LINK TO YOUR CSS -->
+    <link rel="stylesheet" href="car.css">
+    
+    <!-- 2. LINK TO FONT AWESOME (For the Sun/Moon Icon) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- 3. LINK TO YOUR JS -->
+    <script src="car.js" defer></script>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Car Shop</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Cars</a></li>
+            <li><a href="#">Visualizer</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Get Quote</a></li>
+
+            <!-- DAY/NIGHT BUTTON -->
+            <li onclick="toggleDayNight()" style="cursor: pointer;">
+                <!-- Added fa-sun class here -->
+                <i class="fa-solid fa-sun" id="mode-icon" style="color: var(--text-white); font-size: 1.2rem;"></i>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1>Transform Your <br> 
+                <span>Vehicle </span>into Art
+            </h1>
+            <p>Experience the ultimate car customization with our state-of-the-art visualizer. <br> Design your dream car today!</p>
+
+            <!-- COLOR PICKER -->
+            <div class="color-picker">
+                <span style="margin-right: 10px; color: #ccc;">Choose Theme:</span>
+                <div class="dot gold" onclick="changeTheme('#FFD700')"></div>
+                <div class="dot red"  onclick="changeTheme('#ff3333')"></div>
+                <div class="dot blue" onclick="changeTheme('#00eaff')"></div>
+            </div>
+
+            <a href="#" class="btn primary-btn">Start Customizing</a>
+            <a href="#" class="btn secondary-btn">Watch Process</a>
+        </div>
+    </div>
+    
+</body>
+</html>
